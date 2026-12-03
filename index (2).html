@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تخطيط المواقع الإلكترونية - تقرير بحثي</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        
+        <header>
+            <h1>تخطيط المواقع الإلكترونية</h1>
+            <div class="student-info">
+                <p><strong>اسم الطالب:</strong> [اكتب اسمك هنا]</p>
+                <p><strong>الرقم الجامعي:</strong> 2502652</p>
+                <p><strong>رقم السكشن:</strong> 148</p>
+                <p><strong>المعهد:</strong> معهد دلتا العالي لنظم المعلومات المحاسبية</p>
+            </div>
+
+        
+            <div class="interactive-bar">
+                <button id="welcomeBtn" class="btn btn-primary" onclick="showWelcomeMessage()">
+                    اضغط للترحيب 👋
+                </button>
+                <button id="themeBtn" class="btn btn-secondary" onclick="toggleTheme()">
+                    تبديل الوضع الليلي / النهاري 🌓
+                </button>
+                <button id="toggleRefBtn" class="btn btn-outline" onclick="toggleReferences()">
+                    إخفاء / إظهار المراجع 📚
+                </button>
+            </div>
+
+            
+            <div id="welcomeBox" class="welcome-message" style="display: none;"></div>
+        </header>
+
+        
+        <section id="introduction" class="card">
+            <h2>المقدمة</h2>
+            <p>
+                يعد <strong>تخطيط المواقع الإلكترونية</strong> من أهم المراحل الأساسية في عملية تطوير أي موقع ويب ناجح. فقبل أن يبدأ المبرمجون في كتابة الأكواد، وقبل أن يقوم المصممون باختيار الألوان والخطوط، تأتي مرحلة التخطيط كأساس متين يُبنى عليه المشروع بأكمله، وتشمل رسم الشكل العام للموقع وتنظيم صفحاته في هيكل منطقي واضح يُعرف بـ <strong>"خريطة الموقع"</strong>.
+            </p>
+            <p>
+                إن تجاهل هذه المرحلة أو التسرع في الانتقال مباشرة إلى البرمجة يُعد من أكثر الأخطاء شيوعاً التي تؤدي إلى مشاريع غير مكتملة أو مكلفة جداً في التعديلات اللاحقة. فالتخطيط الجيد يشبه رسم مخطط هندسي لمنزل قبل البدء في بنائه، إذ لا يُبنى مشروع متقن دون تخطيط مسبق.
+            </p>
+            <p>
+                يهدف هذا البحث إلى تسليط الضوء على أهمية تخطيط المواقع الإلكترونية، وبيان الأسباب الجوهرية التي تجعل رسم شكل الموقع وتنظيم صفحاته أمراً ضرورياً قبل الشروع في البرمجة، مع استعراض الأدوات الرئيسية والخطوات العملية لتحقيق تخطيط فعال يضمن نجاح المشروع وتحقيق أهدافه.
+            </p>
+
+            <div class="media-box">
+                <img src="website-planning.png" alt="مخطط يوضح مراحل وأدوات تخطيط المواقع الإلكترونية">
+            </div>
+        </section>
+
+        
+        <section id="topic" class="card">
+            <h2>عرض الموضوع</h2>
+
+            <h3>مفهوم تخطيط المواقع الإلكترونية</h3>
+            <p>
+                يُقصد بتخطيط الموقع الإلكتروني العملية المنهجية التي يتم من خلالها تحديد <strong>أهداف الموقع</strong>، وتحديد <strong>الجمهور المستهدف</strong>، وتنظيم المحتوى، وتصميم هيكل الصفحات، ورسم التدفقات التي سيسلكها المستخدم، وذلك قبل البدء في أي أعمال تصميم بصري أو برمجة.
+            </p>
+            <p>
+                يشمل التخطيط عدة عناصر أساسية مثل تحديد الغرض من الموقع (تعريفي، تجاري، إخباري، تعليمي)، ودراسة الجمهور المستهدف واحتياجاته، وتحديد الصفحات الرئيسية والفرعية، وتنظيم المحتوى بطريقة منطقية، ورسم الواجهات بشكل مبسط يوضح أماكن العناصر دون الانشغال بالتفاصيل الجمالية؛ ليحوّل الأفكار المجردة إلى خطة عمل واضحة قابلة للتنفيذ.
+            </p>
+            <p>
+                وبدلاً من الاعتماد على التخمين أو التعديلات المستمرة أثناء البرمجة، يصبح لدى الفريق خريطة وطريقة محددة من أبرزها: <strong>خريطة الموقع</strong>، و<strong>الرسوم التخطيطية</strong>، و<strong>تدفق المستخدم</strong>.
+            </p>
+
+            <h3>لماذا نخطط قبل البرمجة؟</h3>
+            <p>
+                توجد أسباب جوهرية تجعل مرحلة التخطيط ضرورية قبل كتابة أي كود، من أهمها: <strong>توفير الوقت والتكلفة</strong>، و<strong>تحسين تجربة المستخدم</strong>، و<strong>وضوح الرؤية وتوحيد فهم الفريق</strong>، و<strong>تسهيل عملية التصميم والبرمجة اللاحقة</strong>.
+            </p>
+
+            <h3>الخطوات العملية لتخطيط موقع إلكتروني</h3>
+            <p>لتحقيق تخطيط فعال يُفضل اتباع خطوات منظمة:</p>
+            <div class="steps-list">
+                <p><strong>الخطوة الأولى:</strong> تحديد الأهداف والجمهور المستهدف عبر طرح أسئلة أساسية مثل: ما الهدف الرئيسي من الموقع؟ وما الإجراءات المطلوبة؟ ومن هو الجمهور المستهدف وما احتياجاته ومشكلاته؟ فالإجابات توجه جميع القرارات.</p>
+                <p><strong>الخطوة الثانية:</strong> رسم <strong>الهيكل الهرمي للموقع</strong> بحيث تكون الصفحة الرئيسية في الأعلى، تليها الأقسام الرئيسية ثم الصفحات الفرعية، مع ضمان وضوح مكان كل صفحة وسهولة التنقل بينها.</p>
+                <p><strong>الخطوة الثالثة:</strong> جمع المحتوى وتنظيمه عبر جرد عناصر الموقع (نصوص، صور، فيديوهات، ملفات) وتجميعها في فئات منطقية.</p>
+                <p><strong>الخطوة الرابعة:</strong> رسم <strong>الرسوم التخطيطية (Wireframes)</strong> للصفحات الرئيسية (مثل الصفحة الرئيسية وصفحات المنتجات أو الخدمات والاتصال والتحويل) وتحديد أماكن العناصر وأولويات ظهور المحتوى.</p>
+                <p><strong>الخطوة الخامسة:</strong> مراجعة التدفقات وأخذ الموافقة من خلال مراجعة المسارات الرئيسية للمستخدم ومشاركة الرسوم مع أصحاب المصلحة للحصول على موافقتهم قبل بدء التصميم البصري أو البرمجة، مما يحمي المشروع من التغييرات الكبيرة لاحقاً.</p>
+            </div>
+
+            <h3>ملخص خطوات وأدوات التخطيط</h3>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>المرحلة / العنصر</th>
+                            <th>الوصف المختصر</th>
+                            <th>الفائدة الأساسية</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>تحديد الأهداف والجمهور</td>
+                            <td>تحديد غرض الموقع وفهم احتياجات المستخدمين</td>
+                            <td>توجيه القرارات التصميمية والبرمجية بدقة</td>
+                        </tr>
+                        <tr>
+                            <td>خريطة الموقع والهيكل الهرمي</td>
+                            <td>تنظيم الصفحات الرئيسية والفرعية ومسارات التنقل</td>
+                            <td>وضوح بنية الموقع وسهولة تصفحه</td>
+                        </tr>
+                        <tr>
+                            <td>تجميع المحتوى والرسوم التخطيطية</td>
+                            <td>جرد المحتوى ورسم تخطيط مبدئي لمواقع العناصر</td>
+                            <td>تحديد أولويات العرض وتقليل التعديلات اللاحقة</td>
+                        </tr>
+                        <tr>
+                            <td>مراجعة التدفقات والموافقة</td>
+                            <td>اختبار مسار المستخدم واعتماد التصور المبدئي</td>
+                            <td>توفير الوقت والتكلفة وتوحيد رؤية الفريق</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        
+        <section id="references" class="card">
+            <h2>المراجع</h2>
+            <ul class="ref-list">
+                <li>
+                    <a href="https://www.idsc.gov.eg/" target="_blank" rel="noopener noreferrer">
+                        مركز المعلومات ودعم اتخاذ القرار – دليل إرشادي لتخطيط الموقع الحكومي
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.nngroup.com/articles/information-architecture-101/" target="_blank" rel="noopener noreferrer">
+                        هندسة المعلومات وتصميم خرائط الموقع
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.interaction-design.org/literature/topics/ui-design" target="_blank" rel="noopener noreferrer">
+                        تصميم واجهة المستخدم: المبادئ والتطبيقات
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.iso.org/standard/77520.html" target="_blank" rel="noopener noreferrer">
+                        معايير تجربة المستخدم للمواقع والتطبيقات
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.smashingmagazine.com/category/planning/" target="_blank" rel="noopener noreferrer">
+                        دور التخطيط المسبق في نجاح مشاريع تطوير المواقع وزيادة المعلومات
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </div>
+
+    
+    <script>
+        
+        function showWelcomeMessage() {
+            const welcomeBox = document.getElementById("welcomeBox");
+            const currentHour = new Date().getHours();
+            let timeGreeting = "أهلاً بك";
+
+            if (currentHour < 12) {
+                timeGreeting = "صباح الخير! أهلاً بك";
+            } else {
+                timeGreeting = "مساء الخير! أهلاً بك";
+            }
+
+            welcomeBox.innerHTML = `<strong>${timeGreeting}</strong> في صفحتي البحثية حول <em>"تخطيط المواقع الإلكترونية"</em>. أتمنى لك قراءة ممتعة ومفيدة!`;
+            welcomeBox.style.display = "block";
+        }
+
+        
+        function toggleTheme() {
+            document.body.classList.toggle("dark-mode");
+        }
+
+        
+        function toggleReferences() {
+            const refSection = document.getElementById("references");
+            const btn = document.getElementById("toggleRefBtn");
+            
+            if (refSection.style.display === "none") {
+                refSection.style.display = "block";
+                btn.textContent = "إخفاء المراجع 📚";
+            } else {
+                refSection.style.display = "none";
+                btn.textContent = "إظهار المراجع 📚";
+            }
+        }
+    </script>
+</body>
+</html>
+
+    
